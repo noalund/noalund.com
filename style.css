@@ -17,7 +17,6 @@
 body {
     font-size: 112.5%;
     font-family: "EB Garamond", "Garamond", Georgia, serif;
-    font-weight: 400;
     background-image: url("images/snow.gif");
     background-size: cover;
     background-position: center;
@@ -27,11 +26,6 @@ body {
 
 a {
     color: black;
-}
-
-ul {
-    list-style-type: none;
-    padding: 0;
 }
 
 hr {
@@ -85,7 +79,6 @@ main {
     padding: 30px;
     max-width: 900px;
     margin: 50px auto;
-    text-align: center;
     border: 4px solid #333;
     border-radius: 20px;
     box-shadow:
@@ -107,7 +100,7 @@ main {
     }
 }
 
-#drop-cap::first-letter {
+.drop-cap::first-letter {
     font-size: 3rem;
     line-height: 1;
     padding-top: 0.05em;
@@ -115,6 +108,20 @@ main {
 
 #email-name {
     display: none;
+}
+
+/*two columns for home nav buttons*/
+#index-grid ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 260px;
+    margin: 0 auto;
+    gap: 10px 30px;
+}
+
+.no-bullet-lists {
+    list-style-type: none;
+    padding: 0;
 }
 
 .return-button {
@@ -128,7 +135,6 @@ main {
 
 .code-images, .image-page-images {
     width: 100%;
-    height: auto;
 }
 
 .code-images {
@@ -137,6 +143,31 @@ main {
 
 .image-page-images {
     max-width: 600px;
+}
+
+#bio {
+    text-align: left;
+}
+
+#bio ul {
+    padding-left: 1rem;
+}
+
+#about-page-image {
+    display: block;
+    width: 100%;
+}
+
+#bio-portrait-fig {
+    float: left;
+    width: 50%;
+    margin: 0 20px 2rem 0;
+}
+
+#bio-portrait-fig figcaption {
+    margin-top: 0.4rem;
+    font-style: italic;
+    font-size: 0.9rem;
 }
 
 pre {
