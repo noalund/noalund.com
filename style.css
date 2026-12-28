@@ -119,9 +119,13 @@ main {
     gap: 10px 30px;
 }
 
-.no-bullet-lists {
+.no-bullet-lists, .no-bullet-lists-padded {
     list-style-type: none;
     padding: 0;
+}
+
+.no-bullet-lists-padded li {
+    margin-bottom: 1rem;
 }
 
 .return-button {
