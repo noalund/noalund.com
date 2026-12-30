@@ -110,6 +110,24 @@ main {
     display: none;
 }
 
+.brown-text {
+    color: #A52A2A;
+}
+
+.brown-text a {
+    color: inherit
+}
+
+summary, summary a {
+    list-style: none;
+    text-decoration: none;
+}
+
+.summary-main {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
 /*two columns for home nav buttons*/
 #index-grid ul {
     display: grid;
